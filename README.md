@@ -29,3 +29,11 @@ Open `index.html` in your browser.
 - [ ] Deploy with GitHub Pages
 
 <meta name="description" content="A small site built while learning Git, GitHub, and npm.">
+
+## Development
+```
+npm install
+npm run format
+```
+- `npm run format`: format all files with Prettier
+- `npm run format:check`: check formatting without changing files
