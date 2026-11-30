@@ -1,0 +1,17 @@
+{
+  "name": "mysited6",
+  "version": "1.0.0",
+  "description": "[![Live site](https://img.shields.io/badge/live-GitHub%20Pages-brightgreen)](https://myomyatlol198-cmyk.github.io/MySiteD6/)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "^3.10.1"
+  }
+}
