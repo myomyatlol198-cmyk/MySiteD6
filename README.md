@@ -1,5 +1,9 @@
 # My Site
 
+[![Live site](https://img.shields.io/badge/live-GitHub%20Pages-brightgreen)](https://myomyatlol198-cmyk.github.io/MySiteD6/)
+
+**Live site:** https://myomyatlol198-cmyk.github.io/MySiteD6/
+
 A three-page static site built while learning Git and GitHub.
 
 ## What I'm learning
@@ -19,3 +23,4 @@ Open `index.html` in your browser.
 - [x] Push the first commit
 - [ ] Add a stylesheet improvement
 - [ ] Deploy with GitHub Pages
+<meta name="description" content="A small site built while learning Git, GitHub, and npm.">
